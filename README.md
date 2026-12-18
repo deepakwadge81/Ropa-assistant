@@ -12,7 +12,7 @@ It reads the programme's documents (PDF incl. scanned, Word, Excel, PowerPoint, 
 
 ## Download and run (Windows)
 
-1. Open **[Releases](../../releases/latest)** and download `ROPA-Assistant-Windows-v1.1.zip`.
+1. Open **[Releases](../../releases/latest)** and download `2026-12-18-ROPA-Assistant-Windows-v1.1.zip`.
 2. Right-click › **Extract All**, open the `ROPA Assistant` folder and double-click **`ROPA Assistant.exe`**.
 3. If Windows shows a blue SmartScreen warning: **More info › Run anyway** (the app is not code-signed yet).
 
