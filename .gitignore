@@ -1,0 +1,17 @@
+# build and environment
+.venv/
+build/
+dist/
+_deps/
+*.zip
+run_build.cmd
+build_log.txt
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+# local test data and outputs (never commit programme documents or personal data)
+qa/
+qa_stoptb/
+*.json
+!ropa_tool/**/*.schema.json

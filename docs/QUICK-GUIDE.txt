@@ -1,0 +1,60 @@
+================================================================================
+  ROPA ASSISTANT v1.1  |  QUICK GUIDE
+  Piramal Foundation - BIDA  |  For programme and compliance teams
+================================================================================
+
+WHAT IT DOES
+  Reads a programme's documents, asks a short questionnaire and makes:
+    1. ROPA - Pacta's 19-column Data Flow Sheet (Excel), with sources
+    2. Data flow mapping with risk identification (Word, Stop TB format)
+  Runs fully offline. No document or answer leaves your laptop. Uses fixed
+  DPDP rules, not AI. Output is a DRAFT for compliance review.
+
+INSTALL (once)
+  1. Unzip ROPA-Assistant-Windows.zip into Documents. Keep files together.
+  2. Open the folder and double-click "ROPA Assistant.exe".
+  3. If Windows shows a blue warning: More info > Run anyway.
+
+FIVE STEPS
+  1 PROGRAMME      New assessment > programme name, your name.
+                   Add one activity per data flow (e.g. Survey, Health camp).
+  2 DOCUMENTS      Choose the programme folder > Scan documents.
+                   Check each document type; tick only the real states.
+  3 QUESTIONNAIRE  Yellow card = suggested from documents: check, then
+                   "Confirm suggestion". "Don't know" is allowed.
+  4 GAPS           Review each gap, its reason, evidence and the rule.
+                   A reviewer can change a result and add a note.
+  5 EXPORT         Tick outputs > Export. Files are named
+                   YYYY-MM-DD-<Programme>-....xlsx / .docx
+
+RISK LEVELS
+  Severe ....... High gap involving sensitive data (health, X-ray, Aadhaar,
+                 PAN, income, caste, children). Shows as High for Pacta.
+  High ......... Identifiable data exposed, e.g. name + phone on WhatsApp
+  Medium ....... A control or document is missing
+  Low .......... Good-practice / record-keeping gap
+  To confirm ... Answer missing - never treated as compliant
+  No risk ...... Rule not triggered
+
+GOOD TO KNOW
+  * Work saves automatically. Reopen it from Home > Recent assessments.
+  * "To be confirmed" is written where nothing was found. Nothing is guessed.
+  * Every ROPA value has a source: document + page, or programme team.
+  * Phone and Aadhaar numbers are masked in every output.
+  * Recommendations are optional (Export page). DPIA is a later phase.
+  * Documents alone fill about half the ROPA. Consent, access, sharing and
+    breach practice come from the questionnaire - allow 30-45 minutes.
+  * All outputs need review by the compliance manager, WG member and DPO.
+    Re-run when the programme's process or data collection changes.
+
+IF SOMETHING GOES WRONG
+  Password-protected file ...... save an unprotected copy, scan again
+  Old .doc / .xls / .ppt ....... save as .docx / .xlsx / .pptx
+  "Could not be read" (image) .. set the document type yourself
+  File open in Excel / Word .... export saves a "(2)" copy instead
+  Any error .................... your work is saved; send the log from
+                                 Help > Open log folder to BIDA
+
+CONTACT
+  BIDA team - Deepak Wadge (deepak.wadge@piramalswasthya.org)
+================================================================================
