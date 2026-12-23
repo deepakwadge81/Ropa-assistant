@@ -1,0 +1,4 @@
+-r requirements.txt
+pyinstaller>=6.5
+pytest>=8
+pytest-qt>=4.4

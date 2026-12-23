@@ -1,0 +1,56 @@
+================================================================================
+  ROPA ASSISTANT v1.2  |  QUICK GUIDE
+  Piramal Foundation - BIDA  |  For programme and compliance teams
+================================================================================
+
+WHAT IT DOES
+  Reads a programme's documents, helps the team answer a short questionnaire,
+  finds DPDP gaps and makes:
+    1. ROPA - 19-column data flow sheet (Excel), with a source for each value
+    2. Data flow mapping with risks and recommendations (Word)
+  Runs fully offline. No document or answer leaves your laptop. It uses fixed
+  DPDP rules, not AI. Every output is a DRAFT for compliance review.
+
+INSTALL (once, Windows 10 or 11)
+  1. Unzip the file into Documents. Keep all files together.
+  2. Open the "ROPA Assistant" folder, double-click "ROPA Assistant.exe".
+  3. If Windows shows a blue warning: More info > Run anyway.
+
+FIVE STEPS
+  1 DOCUMENTS      New assessment > choose a folder, add files, or drop them.
+                   Press "Read documents". Check the types and the states.
+  2 PROGRAMME      Name, function and prepared by are filled in. Edit if wrong.
+                   Add one activity per data flow (e.g. Survey, Health camp).
+  3 QUESTIONNAIRE  Yellow = found in documents: check, then confirm or change.
+                   Answer the rest. "Don't know" is allowed.
+  4 GAPS           Review each result. "Answer it" opens the question behind
+                   it. A reviewer can change a result and add a note.
+  5 EXPORT         Tick the outputs > Export.
+
+RESULTS
+  Gap ............ a document clause or a confirmed answer shows it
+  Likely gap ..... nothing found in the documents and no answer yet
+  Please verify .. a suggested or missing answer the team must confirm
+  Ask DPO ........ needs a decision by the Data Protection Officer
+  No risk ........ confirmed answers show no gap
+  Risk: Severe (health, ID, financial, caste, children's data), High, Medium, Low
+
+GOOD TO KNOW
+  * Documents fill about one third of the answers. Allow 30-45 minutes.
+  * "Documents still needed" lists what to ask the programme team for.
+  * Blank data flow templates (Excel, Word) are on the GitHub page, in the
+    "templates" folder. Put a filled one in the folder for better answers.
+  * "Organisation policies" loads your policies once for every programme.
+    A policy never closes a check: the team must confirm it is followed.
+  * Work saves automatically. Reopen it from Home > Recent assessments.
+  * Phone and Aadhaar numbers from documents are masked in the outputs.
+
+IF SOMETHING GOES WRONG
+  Password-protected file ...... save an unprotected copy, read again
+  Old .doc / .xls / .ppt ....... save as .docx / .xlsx / .pptx
+  File open in Excel / Word .... export saves a "(2)" copy instead
+  Any error .................... your work is saved; send the log from
+                                 Help > Open log folder
+
+CONTACT   BIDA team - Deepak Wadge (deepak.wadge@piramalswasthya.org)
+================================================================================
